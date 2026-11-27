@@ -788,6 +788,7 @@ footer .legal img{width:34px;height:auto}
       <a href="#about" style="--c:var(--pink)"><small>About</small>Dopamine decor</a>
       <a href="#services" style="--c:var(--yellow)"><small>Services</small>What we style</a>
       <a href="#grove" style="--c:var(--gold)"><small>Signature</small>Our setups</a>
+      <a href="catalogue.html" style="--c:var(--grape)"><small>Prices</small>Catalogue</a>
       <a href="#reels" style="--c:var(--blue)"><small>Work</small>In motion</a>
       <a href="#contact" style="--c:var(--mint)"><small>Contact</small>Get started</a>
     </nav>
@@ -935,7 +936,7 @@ footer .legal img{width:34px;height:auto}
         </div>
       </div>
     </div>
-    <div class="wrap sec-cta"><span class="note">Seen one you like?</span><a class="pill yellow magnetic" href="#contact" data-cursor="Book">Book a signature setup<span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9m-3.5-3.5L12 8l-3.5 3.5"/></svg></span></a></div>
+    <div class="wrap sec-cta"><span class="note">Seen one you like?</span><a class="pill yellow magnetic" href="#contact" data-cursor="Book">Book a signature setup<span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9m-3.5-3.5L12 8l-3.5 3.5"/></svg></span></a><a class="pill line magnetic" href="catalogue.html" data-cursor="Prices">See the full catalogue</a></div>
   </section>
 
   <section class="reels band" id="reels" data-bg="#1A1A1A" data-ch="04" data-chn="In motion" aria-labelledby="reels-h">
@@ -1252,7 +1253,7 @@ const tk = document.getElementById('ticker');
 const words = [['Homes','span'],['bear'],['Offices','em'],['disco'],['Shops','span'],['nutcracker'],['Restaurants','em'],['star'],['Bars','span'],['bauble-red'],['Make it sparkle','em'],['snowflake-chunky']];
 const row = words.map(([w,t]) => t ? `<${t}>${w}</${t}>` : `<img src="img/s/${w}.webp" alt="" loading="lazy">`).join('');
 tk.innerHTML = row + row + row;
-const tk2 = document.getElementById('ticker2'), clients = [['comfort-world','Comfort World',1.25],['exclusive-lines','Exclusive Lines',.62],['fudge','Fudge',1.35],['kiss','Kiss 96.9',1.05],['likuid','Likuid',.62]];
+const tk2 = document.getElementById('ticker2'), clients = [['comfort-world','Comfort World',1.25],['exclusive-lines','Exclusive Lines',.62],['fudge','Fudge',1.35],['kaffi','Kaffi',.95],['kiss','Kiss 96.9',1.05],['likuid','Likuid',.62]];
 const row2 = clients.map(([f,n,sc]) => `<img src="img/clients/${f}.png" alt="${n}" style="--s:${sc}" loading="lazy"><b>&#10022;</b>`).join('');
 tk2.innerHTML = row2.repeat(6);
 const stk = tk.querySelectorAll('img');

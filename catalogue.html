@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signature Setups Catalogue · Dope Deco</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&family=Gloock&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1A1A1A;--ink-2:#55504C;--snow:#F4F1EC;--paper:#FFFFFF;--line:#DDD6CC;--pink:#FF66A0;--yellow:#FFF050;--gold:#C9A55C;--berry:#8B2949;--studio:#EDE6DB;
+--display:'Gloock',Georgia,'Times New Roman',serif;--sans:'Poppins','Helvetica Neue',Arial,sans-serif;--it:'Fraunces',Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{margin:0;background:var(--pink);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+em{font-family:var(--it);font-style:italic;font-weight:300}
+.wrap{width:min(1240px,100% - 2*clamp(18px,4vw,48px));margin-inline:auto}
+.label{font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink)}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,102,160,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(26,26,26,.14)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:44px;width:auto}
+.draft{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;background:var(--yellow);color:var(--ink);padding:7px 11px;border-radius:999px;white-space:nowrap}
+.back{font:500 14px/1 var(--sans);text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:11px 18px;white-space:nowrap;transition:background .25s,color .25s}
+.back:hover{background:var(--ink);color:var(--snow)}
+
+/* hero */
+.hero{padding:clamp(48px,8vw,104px) 0 clamp(28px,4vw,44px)}
+.hero h1{font:400 clamp(44px,7.4vw,104px)/.98 var(--display);letter-spacing:-.015em;margin:22px 0 22px;max-width:14ch}
+.hero p{max-width:60ch;color:var(--ink);font-size:clamp(16px,1.25vw,18px);margin:0}
+
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:clamp(30px,4vw,48px) 0 0}
+.note{background:var(--paper);border:0;box-shadow:0 14px 30px -20px rgba(120,20,60,.6);border-radius:18px;padding:20px 22px;display:flex;gap:14px;align-items:flex-start}
+.note svg{flex:none;width:26px;height:26px;margin-top:2px}
+.note b{display:block;font-weight:600;margin-bottom:2px}
+.note span{color:var(--ink-2);font-size:14px;line-height:1.55}
+@media (max-width:860px){.notes{grid-template-columns:1fr}}
+
+/* filter */
+.filter{position:sticky;top:73px;z-index:15;background:rgba(255,102,160,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:14px 0;margin-top:clamp(28px,4vw,44px);border-bottom:1px solid rgba(26,26,26,.14)}
+.chips{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--ink);border-radius:999px;padding:9px 16px 9px 9px;font:500 14px/1 var(--sans);text-decoration:none;transition:background .25s,color .25s}
+.chips a i{width:22px;height:22px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.chips a:hover,.chips a.on{background:var(--ink);border-color:var(--ink);color:var(--snow)}
+
+/* collections */
+.coll{padding:clamp(48px,7vw,88px) 0 0}
+.coll-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:clamp(24px,3vw,36px)}
+.coll-head h2{font:400 clamp(36px,5vw,64px)/1 var(--display);margin:16px 0 0;letter-spacing:-.01em}
+.coll-head p{margin:0;color:var(--ink);max-width:52ch}
+@media (max-width:760px){.coll-head{grid-template-columns:1fr}}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,26px)}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+
+.card{background:var(--paper);border:0;box-shadow:0 18px 40px -26px rgba(120,20,60,.7);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.media{position:relative;background:var(--studio);aspect-ratio:1020/761;overflow:hidden}
+.media button.zoom{all:unset;cursor:zoom-in;display:block;width:100%;height:100%}
+.media img{width:100%;height:100%;object-fit:cover;transition:opacity .35s ease,transform .6s ease}
+.media:hover img{transform:scale(1.025)}
+.code{position:absolute;top:14px;left:14px;background:var(--ink);color:var(--snow);font:600 12px/1 var(--sans);letter-spacing:.12em;padding:8px 11px;border-radius:999px}
+.view{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;background:var(--snow);border-radius:999px;padding:4px;margin:16px clamp(20px,2.2vw,28px) 0}
+.view:has(> :nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr))}
+.card{container-type:inline-size}
+@container (max-width:520px){.view,.view:has(> :nth-child(5):last-child){grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px}}
+.view::-webkit-scrollbar{display:none}
+.view button{min-width:0;border:0;background:transparent;font:500 13px/1 var(--sans);color:var(--ink);padding:9px 4px;border-radius:999px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.view button[aria-pressed="true"]{background:var(--ink);color:var(--snow)}
+
+.body{padding:clamp(20px,2.2vw,28px);display:flex;flex-direction:column;gap:14px;flex:1}
+.body h3{font:400 clamp(26px,2.4vw,32px)/1.05 var(--display);margin:0}
+.body .desc{margin:0;color:var(--ink-2);font-size:15px}
+.inc{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.inc li{font-size:13px;line-height:1;background:var(--snow);border:1px solid var(--line);border-radius:999px;padding:8px 11px}
+.prices{margin-top:auto;border-top:1px solid var(--line);padding-top:14px;display:grid;gap:8px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.row span{font-size:14px;color:var(--ink-2)}
+.row b{font:400 22px/1 var(--display);white-space:nowrap}
+.row b.tbc{font:500 13px/1 var(--sans);color:var(--ink-2);background:var(--snow);border:1px dashed var(--line);padding:7px 10px;border-radius:8px}
+.row.na b{font:400 13px/1 var(--sans);color:var(--ink-2)}
+.cta{display:inline-flex;align-self:flex-start;align-items:center;gap:10px;border-radius:999px;padding:13px 20px;font:600 14px/1 var(--sans);text-decoration:none;background:var(--yellow);color:var(--ink);box-shadow:0 12px 26px -14px rgba(120,20,60,.55);transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+.cta svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.8;fill:none}
+
+/* footer */
+.fine{margin:clamp(64px,8vw,110px) 0 0;background:var(--ink);color:var(--snow);padding:clamp(40px,6vw,72px) 0}
+.fine h2{font:400 clamp(30px,4vw,52px)/1.02 var(--display);margin:0 0 18px;max-width:18ch}
+.fine ul{margin:0 0 28px;padding-left:18px;color:#CFC8BE;max-width:70ch}
+.fine li{margin-bottom:6px}
+.fine .cta{box-shadow:none}
+.fine small{display:block;margin-top:28px;color:#8E877F;font-size:12px}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:100%}
+dialog::backdrop{background:rgba(26,26,26,.82)}
+dialog img{width:100%;border-radius:18px}
+dialog figcaption{color:var(--snow);text-align:center;margin-top:12px;font-size:14px}
+dialog .x{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:var(--paper);font:500 20px/1 var(--sans);cursor:pointer}
+dialog figure{position:relative;margin:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/wordmark-ink.png" alt="Dope Deco"></a>
+    <a class="back" href="index.html">Back to site</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <span class="label">Signature setups · Season 2026</span>
+    <h1>Signature setup <em>catalogue.</em></h1>
+    <p>Pre-designed signature setups, ready to rent for the season. Pick a setup and add one of our printed backdrops if you'd like one. We handle the design, sourcing, installation and rental, then clear everything away after the season.</p>
+    <div class="notes">
+      <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A55C" stroke-width="1.6"><path d="M4 20V11a8 8 0 0 1 16 0v9z"/><path d="M4 20h16"/></svg><div><b>Backdrop priced separately</b><span>Setup prices don't include a backdrop. Each setup can add a backdrop (solid colour, greeting, your logo, stars or a themed scene), priced on its own line.</span></div></div>
+      <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A55C" stroke-width="1.6"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Delivery by location</b><span>Delivery isn't included. We work it out from your venue's location and add it to your quote.</span></div></div>
+      <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="#C9A55C" stroke-width="1.6"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><div><b>Install and takedown</b><span>Every setup is installed by our team and cleared away after the season.</span></div></div>
+    </div>
+  </section>
+
+  <nav class="filter" aria-label="Collections">
+    <div class="wrap chips" id="chips"></div>
+  </nav>
+
+  <div id="collections"></div>
+</main>
+
+<section class="fine">
+  <div class="wrap">
+    <span class="label" style="color:#F7C9D8;display:block;margin-bottom:18px">Good to know</span>
+    <h2>Seen one you <em>like?</em></h2>
+    <ul>
+      <li>All setups are rented for the season and stay the property of Dope Deco.</li>
+      <li>Setup prices don't include a backdrop. A backdrop can be added to any setup, priced separately.</li>
+      <li>Delivery is extra and depends on your venue's location.</li>
+      <li>Images are 3D visualisations. The finished setup may differ slightly in colour and detail.</li>
+      <li>Want something different? We can also design a fully custom setup for you.</li>
+    </ul>
+    <a class="cta" href="index.html#contact">Book a signature setup<svg viewBox="0 0 16 16"><path d="M3 8h9m-3.5-3.5L12 8l-3.5 3.5"/></svg></a>
+    <small>Dope Deco · Signature setups catalogue · Season 2026</small>
+  </div>
+</section>
+
+<dialog id="lb" aria-label="Enlarged image"><figure><button class="x" type="button" aria-label="Close">&times;</button><img alt=""><figcaption></figcaption></figure></dialog>
+
+<script>
+/* ===== PRICES — fill these in. Leave '' to show "Price to be confirmed". =====
+   setup    = the setup alone (no backdrop)
+   backdrop = the backdrop, added on top */
+const PRICES = {
+  'TC-01': {setup: 'LKR 75,000', backdrop: ''},
+  'TC-02': {setup: 'LKR 145,000', backdrop: ''},
+  'TC-03': {setup: 'LKR 100,000', backdrop: ''},
+  'TC-04': {setup: 'LKR 135,000', backdrop: ''},
+  'WF-01': {setup: 'LKR 120,000', backdrop: ''},
+  'WF-02': {setup: 'LKR 120,000', backdrop: ''},
+  'WF-03': {setup: 'LKR 185,000', backdrop: ''},
+  'WF-04': {setup: 'LKR 165,000', backdrop: ''},
+  'GG-01': {setup: 'LKR 165,000', backdrop: ''},
+  'GG-02': {setup: 'LKR 195,000', backdrop: ''},
+  'GG-03': {setup: 'LKR 295,000', backdrop: ''},
+  'WW-01': {setup: 'LKR 75,000', backdrop: ''},
+  'WW-02': {setup: 'LKR 145,000', backdrop: ''},
+  'WW-03': {setup: 'LKR 165,000', backdrop: ''},
+  'WW-04': {setup: 'LKR 165,000', backdrop: ''}
+};
+
+const SITE = 'index.html#contact';
+const COLLECTIONS = [
+  {id: 'traditional', name: 'Traditional <em>Christmas</em>', plain: 'Traditional Christmas', c: '#C4122E',
+   text: 'Classic green trees with red, striped and glitter baubles, gold starbursts, icicles and a big red bow, over a heap of wrapped gifts.',
+   items: [
+    {code: 'TC-01', img: 'tc-01', name: 'Tree & gifts', text: 'One tall tree with a big red bow, standing in a heap of wrapped gifts.', inc: ['1 dressed tree', 'Red bow', 'Wrapped gift pile']},
+    {code: 'TC-02', img: 'tc-02', name: 'Entrance pair', text: 'Two bowed trees on green skirted plinths, framing a doorway.', inc: ['2 dressed trees', 'Red bows']},
+    {code: 'TC-03', img: 'tc-03', name: 'Tree & stockings', text: 'A bowed tree and its gifts, with stockings hung along a pine garland.', inc: ['1 dressed tree', 'Wrapped gift pile', '2 pine garlands', '6 stockings']},
+    {code: 'TC-04', img: 'tc-04', name: 'Tree & reindeer', text: 'A bowed tree and its gifts, with a pair of glossy gold reindeer in front.', inc: ['1 dressed tree', 'Wrapped gift pile', '2 gold reindeer']}
+   ]},
+  {id: 'woodland', name: 'Woodland <em>Forest</em>', plain: 'Woodland Forest', c: '#8A5A34',
+   text: 'Natural green pines dressed with gold glitter pine cones, white twig branches, crystal icicles and cream poinsettias, with copper wildlife among them.',
+   items: [
+    {code: 'WF-01', img: 'wf-01', name: 'Tree & reindeer', text: 'One dressed pine with a copper reindeer standing beside it.', inc: ['1 dressed pine', 'Copper reindeer']},
+    {code: 'WF-02', img: 'wf-02', name: 'Tree & bear', text: 'One dressed pine with a copper bear wandering past.', inc: ['1 dressed pine', 'Copper bear']},
+    {code: 'WF-03', img: 'wf-03', name: 'Forest & wildlife', text: 'Three pines in staggered heights, with a copper reindeer and bear among them.', inc: ['3 dressed pines', 'Copper reindeer', 'Copper bear']},
+    {code: 'WF-04', img: 'wf-04', name: 'Pine forest', text: 'A trio of dressed pines in staggered heights, no wildlife.', inc: ['3 dressed pines']}
+   ]},
+  {id: 'gilded-grove', name: 'The Gilded <em>Grove</em>', plain: 'Gilded Grove', c: '#D9A93A',
+   text: 'Mirror-gold trees rising from planters heaped with red, silver and disco-ball ornaments. Two panels slot together at 90°, so every tree looks full from every angle.',
+   items: [
+    {code: 'GG-01', img: 'gg-01', name: 'Window pair', text: 'A slim pair, framing a shopfront or entrance.', inc: ['2 mirror-gold trees', '2 ornament-filled planters']},
+    {code: 'GG-02', img: 'gg-02', name: 'Statement trio', text: 'A trio of staggered heights, for sales floors and lobbies.', inc: ['3 mirror-gold trees', '3 ornament-filled planters']},
+    {code: 'GG-03', img: 'gg-03', name: 'Full grove', text: 'Five trees, staggered for depth. For atriums, malls and hotels.', inc: ['5 mirror-gold trees', '5 ornament-filled planters']}
+   ]},
+  {id: 'wintry-white', name: 'Wintry White <em>Christmas</em>', plain: 'Wintry White', c: '#7FB3D9',
+   text: 'Snow-flocked firs hung with crystal drops, icicles and warm lights, over gold-wrapped gifts and giant gold baubles.',
+   items: [
+    {code: 'WW-01', img: 'ww-01', name: 'Crystal tree', text: 'A frosted fir hung with crystal drops and icicles, over gold-wrapped gifts and giant gold baubles.', inc: ['1 frosted fir', 'Gold-wrapped gifts', 'Giant gold baubles']},
+    {code: 'WW-02', img: 'ww-02', name: 'Tree, wreath & table', text: 'The crystal tree and its gifts, with a frosted wreath on a gold arched mirror and a champagne table centrepiece.', inc: ['1 frosted fir', 'Gifts & giant baubles', 'Wreath on gold arched mirror', 'Table centrepiece']},
+    {code: 'WW-03', img: 'ww-03', name: 'The full scene, with reindeer', text: 'Tree, gifts, wreath and centrepiece together, with a glossy white reindeer.', inc: ['1 frosted fir', 'Gifts & giant baubles', 'Wreath on gold arched mirror', 'Table centrepiece', 'White reindeer']},
+    {code: 'WW-04', img: 'ww-04', name: 'The full scene, with bear', text: 'Tree, gifts, wreath and centrepiece together, with a white bear.', inc: ['1 frosted fir', 'Gifts & giant baubles', 'Wreath on gold arched mirror', 'Table centrepiece', 'White bear']}
+   ]}
+];
+// backdrop styles, as on the main site's configurator (an image exists for each: img/<code>-<style>.webp)
+const BD_NAMES = {solid: 'Solid', greet: 'Greeting', logo: 'Logo', stars: 'Stars', theme: 'Theme'};
+const BD_LONG = {solid: 'solid colour', greet: 'Season\u2019s Greetings', logo: 'your logo', stars: 'printed stars', theme: 'themed scene'};
+const ALL = ['solid', 'greet', 'logo', 'stars', 'theme'], NO_THEME = ['solid', 'greet', 'logo', 'stars'];
+const BD = {
+  'tc-01': ALL, 'tc-02': ALL, 'tc-03': ALL, 'tc-04': ALL,
+  'wf-01': ALL, 'wf-02': ALL, 'wf-03': ALL, 'wf-04': ALL,
+  'gg-01': NO_THEME, 'gg-02': NO_THEME, 'gg-03': NO_THEME, // the Gilded Grove has no themed scene
+  'ww-01': ALL, 'ww-02': ALL, 'ww-03': ALL, 'ww-04': ALL
+};
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const price = v => v ? `<b>${esc(v)}</b>` : `<b class="tbc">Price to be confirmed</b>`;
+
+document.getElementById('chips').innerHTML = COLLECTIONS.map(c => `<a href="#${c.id}" style="--c:${c.c}"><i></i>${c.plain}</a>`).join('');
+document.getElementById('collections').innerHTML = COLLECTIONS.map((c, ci) => `
+  <section class="coll wrap" id="${c.id}" aria-labelledby="${c.id}-h">
+    <div class="coll-head">
+      <div><span class="label">0${ci + 1} · ${c.items.length} setups</span><h2 id="${c.id}-h">${c.name}</h2></div>
+      <p>${c.text}</p>
+    </div>
+    <div class="grid">${c.items.map(it => {
+      const bds = BD[it.img] || [], bd = bds.length > 0, p = PRICES[it.code] || {};
+      return `<article class="card" data-code="${it.code}">
+        <div class="media">
+          <button class="zoom" type="button" aria-label="Enlarge ${esc(it.name)}"><img src="img/catalogue/${it.img}.webp" alt="${esc(c.plain)}: ${esc(it.name)}, setup only" loading="lazy" width="1020" height="761"></button>
+          <span class="code">${it.code}</span>
+        </div>
+        ${bd ? `<div class="view" role="group" aria-label="Preview a backdrop"><button type="button" data-v="" aria-pressed="true">None</button>${bds.map(b => `<button type="button" data-v="-${b}" data-n="${BD_LONG[b]}" aria-pressed="false">${BD_NAMES[b]}</button>`).join('')}</div>` : ''}
+        <div class="body">
+          <h3>${esc(it.name)}</h3>
+          <p class="desc">${esc(it.text)}</p>
+          <ul class="inc" aria-label="Included">${it.inc.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+          <div class="prices">
+            <div class="row"><span>Setup</span>${price(p.setup)}</div>
+            ${bd ? `<div class="row"><span>Add backdrop <small style="display:block;font-size:12px">${bds.map(b => BD_LONG[b]).join(', ').replace(/, ([^,]*)$/, ' or $1')}</small></span>${p.backdrop ? price(p.backdrop) : '<b class="tbc">Depends on size</b>'}</div>` : ''}
+            <div class="row na"><span>Delivery</span><b>Based on location</b></div>
+          </div>
+          <a class="cta" href="${SITE}">Enquire about ${it.code}<svg viewBox="0 0 16 16"><path d="M3 8h9m-3.5-3.5L12 8l-3.5 3.5"/></svg></a>
+        </div>
+      </article>`; }).join('')}
+    </div>
+  </section>`).join('');
+
+// preview toggle: setup only / with backdrop
+document.querySelectorAll('.card').forEach(card => {
+  const img = card.querySelector('.media img'), base = img.getAttribute('src').replace('.webp', '');
+  card.querySelectorAll('.view button').forEach(b => b.addEventListener('click', () => {
+    card.querySelectorAll('.view button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    img.style.opacity = .3;
+    const n = new Image(); n.src = base + b.dataset.v + '.webp';
+    n.onload = () => { img.src = n.src; img.alt = img.alt.replace(/, (setup only|with .+ backdrop)$/, b.dataset.v ? `, with ${b.dataset.n} backdrop` : ', setup only'); img.style.opacity = 1; };
+  }));
+});
+
+// lightbox
+const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('figcaption');
+document.querySelectorAll('.zoom').forEach(z => z.addEventListener('click', () => {
+  const i = z.querySelector('img'); lbImg.src = i.src; lbImg.alt = i.alt; lbCap.textContent = z.closest('.card').dataset.code + ' · ' + i.alt;
+  lb.showModal();
+}));
+lb.querySelector('.x').addEventListener('click', () => lb.close());
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+
+// highlight the chip for the collection in view
+const chips = [...document.querySelectorAll('#chips a')];
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) chips.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), {rootMargin: '-40% 0px -55% 0px'});
+document.querySelectorAll('.coll').forEach(s => io.observe(s));
+</script>
+</body>
+</html>
